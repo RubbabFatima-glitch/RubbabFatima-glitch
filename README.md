@@ -2,6 +2,11 @@
 
 **Software Engineering Student | Frontend Developer | Building Livaamarket**
 
+![Profile Views](https://komarev.com/ghpvc/?username=RubbabFatima-glitch&color=blue)
+![GitHub Followers](https://img.shields.io/github/followers/RubbabFatima-glitch?style=social)
+
+> Building Livaamarket — a complete webstore with Frontend, Backend, Database & UI/UX.
+
 I am a 1st Semester Software Engineering student at UET Taxila (University of Engineering and Technology, Taxila). I am interested in Programming and Web Development.
 
 ### 🚀 Projects
