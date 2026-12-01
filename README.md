@@ -15,8 +15,12 @@ I have learnt HTML, C, C++, Python, MySQL, Java Script.
 I can make websites in Localwp, Visual Studio, XAMPP and Code Blox. 
 
 Certification: 
-SEO Content Writing Course from NDA of one and half month.      (July, 2026) 
-Vibe Coding Course from NDA of one and half month.              (July, 2026) 
-Spoken English Course From NDA of one and half month.           (July, 2026) 
-Shopify Store and Meta Ads Corse From NDA of one and half month (July, 2026) 
+SEO Content Writing Course from NDA of one and half month.       (July, 2026) 
+Vibe Coding Course from NDA of one and half month.               (July, 2026) 
+Spoken English Course from NDA of one and half month.            (July, 2026) 
+Shopify Store and Meta Ads Corse from NDA of one and half month. (July, 2026) 
+Video Editing with AI Course from NDA of one and half month.     (Oct , 2026)
+Canva and Freelancing Course from NDA of one and half month.     (Oct , 2026)
 Currently doing some other courses related to Cloud and AI from Houwei ICT Academy and I am also participating in Cloud Track Competition.
+I am also enrolled in Siemens Expedite Skills Track.
+Recently, got Coursera License approval. 
